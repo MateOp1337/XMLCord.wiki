@@ -1,2 +1,2 @@
-[License](LICENSE)
-[Changelogs](CHANGELOG.md)
+[License](../LICENSE)
+[Changelogs](../CHANGELOG.md)
