@@ -1,2 +1,2 @@
-[License](../LICENSE)
-[Changelogs](../CHANGELOG.md)
+[License](../blob/main/LICENSE)
+[Changelogs](../blob/main/CHANGELOG.md)
