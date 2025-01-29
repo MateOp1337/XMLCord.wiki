@@ -48,7 +48,7 @@ Specify and use arguments in events as follows:
 3. **Valid Values**: Ensure values are valid and within expected ranges.
 4. **Documentation Consistency**: Cross-check with the latest Discord.py documentation for accuracy.
 
-[Learn more about arguments](arguments.md)
+[Learn more about arguments](Arguments)
 
 ### 4. Event Handlers
 
